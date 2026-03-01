@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="icon.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DUROVNUMBS — Official Digital Assets</title>
+    <style>
+        :root {
+            --bg: #000000;
+            --card: #0a0a0a;
+            --accent: #0070f3;
+            --accent-glow: rgba(0, 112, 243, 0.5);
+            --text: #ffffff;
+            --text-dim: #888888;
+            --danger: #ff4d4d;
+        }
+
+        @keyframes mesh {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        body {
+            background: var(--bg);
+            background-image: radial-gradient(at 0% 0%, hsla(210,100%,15%,1) 0, transparent 50%), 
+                              radial-gradient(at 50% 0%, hsla(220,100%,10%,1) 0, transparent 50%),
+                              radial-gradient(at 100% 0%, hsla(230,100%,15%,1) 0, transparent 50%);
+            background-attachment: fixed;
+            color: var(--text);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+            background: linear-gradient(90deg, #fff, #0070f3, #fff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: mesh 5s linear infinite;
+        }
+
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 15px;
+            margin: 40px 0;
+        }
+
+        .country-card {
+            background: var(--card);
+            border: 1px solid #222;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .country-card:hover {
+            border-color: var(--accent);
+            box-shadow: 0 0 20px rgba(0, 112, 243, 0.2);
+            transform: scale(1.02);
+        }
+
+        .country-info span { display: block; }
+        .c-name { font-weight: 600; font-size: 1.1rem; }
+        .c-qty { font-size: 0.8rem; color: var(--text-dim); }
+        .c-price { color: var(--accent); font-weight: 800; font-size: 1.2rem; }
+
+        .rules-box {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 4px solid var(--accent);
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rules-box h2 { font-size: 1.2rem; margin-top: 0; color: var(--accent); }
+        .rules-box ul { padding-left: 20px; margin-bottom: 0; }
+        .rules-box li { margin-bottom: 10px; font-size: 0.95rem; }
+
+        .btn-buy {
+            display: block;
+            background: var(--accent);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 20px var(--accent-glow);
+            transition: 0.3s;
+            margin-bottom: 50px;
+        }
+
+        .btn-buy:hover { transform: translateY(-3px); box-shadow: 0 6px 30px var(--accent-glow); }
+
+        .legal-box {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid #222;
+            padding: 40px;
+            border-radius: 16px;
+            font-size: 0.85rem;
+            color: #ccc;
+            line-height: 1.7;
+        }
+
+        .legal-box h2 { color: #fff; margin-bottom: 20px; border-left: 4px solid var(--accent); padding-left: 15px; }
+        .legal-box h3 { color: var(--accent); font-size: 1rem; margin-top: 25px; }
+
+        footer { text-align: center; padding: 50px; color: var(--text-dim); font-size: 0.8rem; }
+
+        @media (max-width: 600px) {
+            .price-grid { grid-template-columns: 1fr; }
+            .logo { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo">DUROVNUMBS</div>
+        <p style="color: var(--text-dim)">Global Digital Access Provider</p>
+    </header>
+
+    <div style="background: rgba(59, 130, 246, 0.1); padding: 20px; border-radius: 12px; margin-bottom: 30px; text-align: center; border: 1px solid var(--accent);">
+        📧 <span style="color: var(--accent); font-weight: bold;">REQUIRED:</span> При покупке необходима ваша почта для привязки безопасности.
+    </div>
+
+    <div class="price-grid">
+        <div class="country-card"><div class="country-info"><span class="c-name">🇧🇩 Бангладеш</span><span class="c-qty">275 шт.</span></div><div class="c-price">129₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇮🇳 Индия</span><span class="c-qty">136 шт.</span></div><div class="c-price">135₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇮🇩 Индонезия</span><span class="c-qty">64 шт.</span></div><div class="c-price">139₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇮🇷 Иран</span><span class="c-qty">60 шт.</span></div><div class="c-price">144₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇻🇳 Вьетнам</span><span class="c-qty">59 шт.</span></div><div class="c-price">168₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇲🇽 Мексика</span><span class="c-qty">36 шт.</span></div><div class="c-price">212₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇨🇱 Чили</span><span class="c-qty">35 шт.</span></div><div class="c-price">187₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇵🇰 Пакистан</span><span class="c-qty">33 шт.</span></div><div class="c-price">167₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇦🇷 Аргентина</span><span class="c-qty">31 шт.</span></div><div class="c-price">205₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇻🇪 Венесуэла</span><span class="c-qty">25 шт.</span></div><div class="c-price">237₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇲🇾 Малайзия</span><span class="c-qty">24 шт.</span></div><div class="c-price">222₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇸🇾 Сирия</span><span class="c-qty">24 шт.</span></div><div class="c-price">183₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇹🇭 Таиланд</span><span class="c-qty">23 шт.</span></div><div class="c-price">242₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇺🇿 Узбекистан</span><span class="c-qty">19 шт.</span></div><div class="c-price">216₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇹🇷 Турция</span><span class="c-qty">18 шт.</span></div><div class="c-price">267₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇪🇪 Эстония</span><span class="c-qty">17 шт.</span></div><div class="c-price">359₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇫🇮 Финляндия</span><span class="c-qty">17 шт.</span></div><div class="c-price">243₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇨🇺 Куба</span><span class="c-qty">17 шт.</span></div><div class="c-price">222₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇬🇧 Великобритания</span><span class="c-qty">16 шт.</span></div><div class="c-price">257₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇯🇵 Япония</span><span class="c-qty">15 шт.</span></div><div class="c-price">358₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇱🇰 Шри-Ланка</span><span class="c-qty">14 шт.</span></div><div class="c-price">199₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇦🇫 Афганистан</span><span class="c-qty">12 шт.</span></div><div class="c-price">223₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇫🇯 Фиджи</span><span class="c-qty">12 шт.</span></div><div class="c-price">261₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇧🇷 Бразилия</span><span class="c-qty">9 шт.</span></div><div class="c-price">168₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇦🇲 Армения</span><span class="c-qty">8 шт.</span></div><div class="c-price">438₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇮🇶 Ирак</span><span class="c-qty">7 шт.</span></div><div class="c-price">268₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇲🇻 Maldives</span><span class="c-qty">6 шт.</span></div><div class="c-price">365₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇹🇲 Туркменистан</span><span class="c-qty">3 шт.</span></div><div class="c-price">232₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇭🇰 Гонконг</span><span class="c-qty">2 шт.</span></div><div class="c-price">342₽</div></div>
+        <div class="country-card"><div class="country-info"><span class="c-name">🇺🇸 США</span><span class="c-qty">1 шт.</span></div><div class="c-price">130₽</div></div>
+    </div>
+
+    <div class="rules-box">
+        <h2>⚠️ ИНФОРМАЦИЯ ДЛЯ ПОКУПАТЕЛЯ</h2>
+        <ul>
+            <li><strong>Тип:</strong> Свежереги (новые), без отлежки.</li>
+            <li><strong>Гарантии:</strong> Аккаунты продаются в одни руки. Возврата, обмена и замены — <strong>НЕТ</strong>.</li>
+            <li><strong>Риски:</strong> Бан, фриз или слет номера после покупки — ваша ответственность.</li>
+            <li><strong>Совет:</strong> Используйте качественные прокси. Вход без них ведет к бану.</li>
+        </ul>
+    </div>
+
+    <a href="https://t.me/PaulDurov_Manager" class="btn-buy">ОФОРМИТЬ ЗАКАЗ ЧЕРЕЗ МЕНЕДЖЕРА</a>
+
+    <div class="legal-box">
+        <h2>ПУБЛИЧНАЯ ОФЕРТА</h2>
+        <p><strong>Проект: DUROVNUMBS</strong> | Дата редакции: 28 февраля 2026 года</p>
+        
+        <h3>1. ОБЩИЕ ПОЛОЖЕНИЯ</h3>
+        <p>1.1. Настоящий документ является публичной офертой в соответствии со ст. 437 ГК РФ. 1.2. Акцептом данной оферты считается факт совершения оплаты через Crypto Bot. 1.3. Совершая оплату, Покупатель подтверждает полное согласие с данными условиями.</p>
+
+        <h3>2. ПРЕДМЕТ ДОГОВОРА</h3>
+        <p>2.1. Предоставление доступа к аккаунту Telegram (TDATA, Session или код). 2.2. Товар является цифровым контентом одноразового использования. 2.3. Аккаунты — свежие регистрации без гарантии «отлежки».</p>
+
+        <h3>3. ПОРЯДОК РАСЧЕТОВ</h3>
+        <p>3.1. Оплата производится в USDT/TON через Crypto Bot. 3.2. P2P-переводы с карт приравниваются к прямой оплате цифрового актива. 3.3. Обязательства исполнены в момент зачисления средств в системе Crypto Bot.</p>
+
+        <h3>4. ОТКАЗ ОТ ГАРАНТИЙ И ВОЗВРАТА</h3>
+        <p style="color: var(--danger); font-weight: bold;">4.1. ВОЗВРАТ ДЕНЕЖНЫХ СРЕДСТВ ИЛИ ОБМЕН ТОВАРА НЕ ПРЕДУСМОТРЕН.<br>
+        4.2. Работоспособность гарантируется только на момент передачи данных.<br>
+        4.3. Продавец не несет ответственности за баны, фризы или логауты после передачи товара.<br>
+        4.4. Риски за использование публичных IP/VPN лежат на Покупателе.</p>
+
+        <h3>5. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ</h3>
+        <p>5.1. Продавец не отвечает за убытки Покупателя от использования аккаунтов. 5.2. Покупатель обязуется соблюдать правила Telegram.</p>
+    </div>
+
+    <footer>
+        &copy; 2026 DUROVNUMBS. DEPLOYED VIA VERCEL.
+    </footer>
+</div>
+
+</body>
+</html>
